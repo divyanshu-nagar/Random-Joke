@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jokes</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <% if(joke && category){ %>
+    <div class="container">
+   <h1 class="head"> 😂 <%= category %> 😂 </h1>
+   <h4 class="line"> <%= joke %> </h4>
+   <form action="/get-joke" method="get">
+    <button class="btn" type="submit">Get Another Joke</button>
+   </form>
+    </div>
+    
+   <% } else{ %>
+    <div class="container">
+    <h1 class="head">😂 Random joke generator 😂</h1>
+    <h4 class="line">Click on Get Joke to get random joke</h4>
+    <form action="/get-joke" method="get">
+    <button class="btn" type="submit">Get Joke</button>
+    </form>
+    </div>
+    <% } %>
+</body>
+</html>

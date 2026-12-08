@@ -1,0 +1,79 @@
+body{
+    background-color: #774D78;
+}
+.container{
+    min-height: 70vh;
+    height: auto;
+    color: white;
+    width: 90%;
+    margin: 10% auto;
+    max-width: 850px;
+    /* margin: 10% 20%; */
+    background-color:#AF8EB1;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center ;
+}
+.head{
+    font-size: clamp(1.5rem, 4vw, 3rem);
+    text-align: center;
+    color: #ffff;
+}
+form{
+    display: flex;
+    justify-content: center;
+}
+.line{
+    font-size: clamp(1.1rem, 2.5vw, 2rem);
+    text-align: center;
+    justify-content: center;
+    padding-top: 40px;
+    color: #123458;
+}
+
+.btn{
+    height: 50px;
+    width: 250px;
+    font-size: 1.3rem;
+    background-color: #16A34A ;
+    border-radius: 10px;
+    border: none;
+    color: #ffff;
+    margin-top: 30px;
+    /* width: 90px; */
+}
+
+@media (max-width : 767px){
+
+.line{
+    padding-top: 70px;
+}
+.btn{
+    width: 180px;
+    font-size: 1.1rem;
+    /* margin-left: 25%; */
+    /* margin-top: 62%; */
+}
+.container{
+    margin-top: 40%;
+    min-height: 50vh;
+}
+}
+@media (min-width : 767px) and (max-width : 1024px) {
+
+.line{
+    padding-top: 70px;
+}
+.btn{
+    width: 280px;
+    font-size: 1.4rem;
+    /* margin-left: 25%; */
+    margin-top: 90px;
+}
+.container{
+    margin-top: 30%;
+    min-height: 60vh;
+}
+}
+
